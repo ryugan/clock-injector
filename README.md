@@ -1,12 +1,14 @@
 # Clock injector
 
-A Chrome extension prototype, built with React, to restyle a web page from a small popup.
+A proof of concept: a Chrome extension, built with React, that adapts a web page I don't own to my own needs.
 
-> **Status:** unfinished prototype from 2019, kept as an archive. It uses Manifest V2, which current versions of Chrome no longer support, and its dependencies are out of date.
+> **Status:** unfinished proof of concept from 2019, kept as an archive. It uses Manifest V2, which current versions of Chrome no longer support, and its dependencies are out of date.
 
 ## The idea
 
-Open the popup, pick a color, and the background of the page in the current tab changes.
+You don't need access to a site's source code to change how it looks and behaves in your own browser. An extension can inject its own scripts into the page, and only you see the result.
+
+Changing the background color was the first test: open the popup, pick a color, and the current page follows. It looks trivial, but once a script can change a color, it can change almost anything on the page: move things around, hide them or add new features.
 
 ## What is done
 
